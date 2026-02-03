@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HireSphere | Future of Hiring</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <!-- Navigation -->
+        <nav class="navbar glass">
+            <div class="logo">HireSphere</div>
+            <ul class="nav-links">
+                <li data-target="home" class="active">Home</li>
+                <li data-target="jobs">Jobs</li>
+                <li data-target="feedback">Feedback</li>
+                <li data-target="dashboard">Dashboard</li>
+            </ul>
+            <div class="auth-buttons">
+                <button id="login-btn" class="btn glow-btn">Login</button>
+                <button id="signup-btn" class="btn outline-btn">Sign Up</button>
+            </div>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main>
+            <!-- Home Section -->
+            <section id="home" class="view active-view">
+                <div class="hero">
+                    <h1 class="glitch" data-text="Find Your Future">Find Your Future</h1>
+                    <p class="subtitle">The next-generation platform for elite talent.</p>
+                    <button class="btn glow-btn-large" id="explore-jobs-btn">Explore Opportunities</button>
+                </div>
+                <div id="job-categories-preview" class="scroll-section">
+                    <!-- Categories injected by JS -->
+                </div>
+            </section>
+
+            <!-- Jobs Section (Full List) -->
+            <section id="jobs" class="view">
+                <h2>Available Positions</h2>
+                <div class="job-grid" id="job-list">
+                    <!-- Jobs injected by JS -->
+                </div>
+            </section>
+
+            <!-- Dashboard Section -->
+            <section id="dashboard" class="view">
+                <h2>User Dashboard</h2>
+                <div class="dashboard-grid">
+                    <div class="card glass">
+                        <h3>Applications</h3>
+                        <p class="stat">12</p>
+                    </div>
+                    <div class="card glass">
+                        <h3>Interviews</h3>
+                        <p class="stat">2</p>
+                    </div>
+                    <div class="card glass">
+                        <h3>Profile Views</h3>
+                        <p class="stat">450</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Feedback Section -->
+            <section id="feedback" class="view">
+                <h2>System Feedback</h2>
+                <form id="feedback-form" class="glass-form">
+                    <div class="input-group">
+                        <label>Identity Protocol</label>
+                        <input type="text" placeholder="Username / Email" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Transmission</label>
+                        <textarea placeholder="Enter your feedback..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn glow-btn">Transmit</button>
+                </form>
+            </section>
+        </main>
+
+        <!-- Modals -->
+        <div id="login-modal" class="modal">
+            <div class="modal-content glass">
+                <span class="close">&times;</span>
+                <h2>Access Terminal</h2>
+                <form id="login-form">
+                    <input type="email" placeholder="Email" required>
+                    <input type="password" placeholder="Password" required>
+                    <button type="submit" class="btn glow-btn">Authenticate</button>
+                </form>
+            </div>
+        </div>
+        
+        <div id="signup-modal" class="modal">
+            <div class="modal-content glass">
+                <span class="close">&times;</span>
+                <h2>New Identity</h2>
+                <form id="signup-form">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email" required>
+                    <input type="password" placeholder="Password" required>
+                    <button type="submit" class="btn glow-btn">Register</button>
+                </form>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2099 HireSphere Systems. All rights reserved.</p>
+        </footer>
+    </div>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
